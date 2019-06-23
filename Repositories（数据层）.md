@@ -18,7 +18,7 @@
  
  在App\Providers 目录下创建 RepositoriesServiceProvider 文件
 
- `
+  ```
 <?php
 /**
  * RepositoriesServiceProvider.php
@@ -29,7 +29,6 @@
  * createTime: 2019/6/22 2:50 PM
  * @copyright Copyright (c) blog (http://www.costalong.com)
  */
-
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
@@ -77,14 +76,17 @@ class RepositoriesServiceProvider extends ServiceProvider
         return [];
     }
 }
-`
+```
+
+
 ## 修改config/app.php 文件中的的 providers 数组添加：
-`
-[
-//
-App\Providers\RepositoriesServiceProvider::class,  // 加载数据层
-]
-`
+
+```
+   [
+    //
+    App\Providers\RepositoriesServiceProvider::class,  // 加载数据层
+   ]
+```
 
 
 
